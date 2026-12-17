@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Tên này thành địa chỉ: a-tai.<tài khoản>.workers.dev
+  "name": "a-tai",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "vars": {
+    // Số khách khởi đầu. Mỗi lượt ghé thật cộng thêm 1.
+    "START_COUNT": "1212"
+  },
+  "durable_objects": {
+    "bindings": [{ "name": "VISITS", "class_name": "VisitCounter" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["VisitCounter"] }],
+  "observability": { "enabled": true }
+}

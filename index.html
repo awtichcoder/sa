@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>A Tài - Bánh mì và xôi thập cẩm Sa Đéc</title>
+  <meta name="description" content="Bánh mì thập cẩm 15k, 20k. Xôi thập cẩm 20k, 25k. Xe A Tài, 50 Tôn Đức Thắng, Sa Đéc, Đồng Tháp. Zalo 0963 730 809.">
+  <meta name="theme-color" content="#ffd91a">
+  <link rel="icon" type="image/png" href="./favicon.png">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="A Tài - Bánh mì và xôi thập cẩm Sa Đéc">
+  <meta property="og:description" content="Ổ thập cẩm từ 15k. 50 Tôn Đức Thắng, Sa Đéc.">
+  <!-- Khi có tên miền, đổi thành địa chỉ đầy đủ, ví dụ https://ten-mien-cua-ban/og.jpg -->
+  <meta property="og:image" content="/og.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEstablishment",
+    "name": "A Tài",
+    "servesCuisine": "Bánh mì, xôi",
+    "telephone": "+84963730809",
+    "priceRange": "15.000đ - 25.000đ",
+    "address": { "@type": "PostalAddress", "streetAddress": "50 Tôn Đức Thắng", "addressLocality": "Sa Đéc", "addressRegion": "Đồng Tháp", "addressCountry": "VN" },
+    "geo": { "@type": "GeoCoordinates", "latitude": 10.2957173, "longitude": 105.7534047 },
+    "openingHours": ["Mo-Su 06:00-10:00", "Mo-Su 16:00-21:00"]
+  }
+  </script>
+  <link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+  <a class="skip" href="#thuc-don">Tới thực đơn</a>
+  <div class="rays" aria-hidden="true"><i></i></div>
+  <canvas id="stage" aria-hidden="true"></canvas>
+
+  <header class="bar">
+    <a class="brand" href="#top"><img src="./images/logo.webp" width="528" height="473" alt="">A&nbsp;Tài</a>
+    <nav aria-label="Trong trang">
+      <a href="#thuc-don">Thực đơn</a>
+      <a href="#chuyen">Chuyện A&nbsp;Tài</a>
+      <a href="#ghe">Đường tới xe</a>
+    </nav>
+    <a class="btn small" data-zalo href="https://zalo.me/0963730809" target="_blank" rel="noopener">Nhắn&nbsp;Zalo</a>
+  </header>
+
+  <main id="top">
+    <!-- 1. Màn hình đầu -->
+    <section class="hero" id="hero">
+      <h1>A&nbsp;Tài</h1>
+      <div class="hero-foot">
+        <div class="pitch">
+          <p>Bánh mì và xôi thập cẩm ở Sa&nbsp;Đéc. Một ổ từ 15&nbsp;nghìn.</p>
+          <div class="row">
+            <a class="btn" href="#thuc-don">Xem thực đơn</a>
+            <a class="btn ghost wide-only" data-zalo href="https://zalo.me/0963730809" target="_blank" rel="noopener">Nhắn&nbsp;Zalo</a>
+          </div>
+        </div>
+        <div class="facts">
+          <p class="open" data-open></p>
+          <p class="visits" data-visits hidden><span class="digits"></span> lượt khách đã ghé</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Kẹp một ổ -->
+    <section class="build" id="build">
+      <div class="pin">
+        <div class="build-copy">
+          <h2>Một ổ thập cẩm có gì</h2>
+          <ol class="steps">
+            <li><h3>Ổ bánh nóng, nước xốt</h3><p>Rạch dọc một đường, phết xốt cho thấm vào ruột bánh.</p></li>
+            <li><h3>Chả lụa, thịt nguội</h3><p>Xếp so le dọc thân bánh, cắn chỗ nào cũng trúng thịt.</p></li>
+            <li><h3>Chà bông</h3><p>Rải một lớp tơi, gặp nước xốt là đậm vừa miệng.</p></li>
+            <li><h3>Dưa leo, đồ chua</h3><p>Phần giòn và mát, để miếng thịt bớt ngấy.</p></li>
+            <li><h3>Ngò, ớt</h3><p>Không ăn cay thì dặn trước một tiếng.</p></li>
+            <li><h3>Khép lại, ăn liền</h3><p>Bánh ngon nhất lúc vỏ còn giòn.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Thực đơn -->
+    <section class="menu" id="thuc-don">
+      <div class="wrap">
+        <div class="menu-head">
+          <h2>Thực đơn</h2>
+          <p>Bấm vào giá để thêm vào đơn, rồi gửi đơn qua Zalo.</p>
+        </div>
+
+        <article class="dish">
+          <img src="./images/banh-mi.webp" width="600" height="388" loading="lazy" alt="Ổ bánh mì kẹp thịt, cà rốt, dưa leo, ngò và ớt">
+          <div>
+            <h3>Bánh mì thập cẩm</h3>
+            <div class="prices">
+              <button class="burst" data-item="Bánh mì thập cẩm" data-price="15"><b>15k</b></button>
+              <button class="burst" data-item="Bánh mì thập cẩm" data-price="20"><b>20k</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish flip">
+          <img src="./images/xoi.webp" width="675" height="485" loading="lazy" alt="Hộp xôi thập cẩm lót lá chuối, có trứng, thịt, đồ chua và ngò">
+          <div>
+            <h3>Xôi thập cẩm</h3>
+            <div class="prices">
+              <button class="burst" data-item="Xôi thập cẩm" data-price="20"><b>20k</b></button>
+              <button class="burst" data-item="Xôi thập cẩm" data-price="25"><b>25k</b></button>
+            </div>
+          </div>
+        </article>
+
+        <form class="order" id="order">
+          <h3>Đơn của bạn</h3>
+          <p class="empty">Chưa có món nào. Bấm vào một mức giá ở trên để bắt đầu.</p>
+          <ul class="lines"></ul>
+          <div class="filled" hidden>
+            <label for="note">Giờ lấy và lời dặn</label>
+            <input id="note" name="note" type="text" maxlength="140" autocomplete="off" placeholder="Ví dụ: 6 giờ 30 ghé lấy, không ớt">
+            <p class="total">Tổng cộng <strong></strong></p>
+            <a class="btn" id="send" href="https://zalo.me/0963730809" target="_blank" rel="noopener">Chép đơn và mở Zalo</a>
+          </div>
+          <p class="status" role="status"></p>
+        </form>
+      </div>
+
+      <div class="photos">
+        <img src="./images/xoi-2.webp" width="570" height="550" loading="lazy" alt="Hai hộp xôi có trứng và chà bông">
+        <img src="./images/nhan.webp" width="399" height="430" loading="lazy" alt="Các khay nhân: chả, thịt nguội, chà bông, dưa leo, ngò, đồ chua">
+        <img src="./images/xoi-xa-xiu.webp" width="700" height="564" loading="lazy" alt="Xôi xá xíu rắc tóp mỡ và ngò">
+      </div>
+    </section>
+
+    <!-- 4. Câu chuyện -->
+    <section class="story" id="chuyen">
+      <div class="pin">
+        <div class="pages">
+          <div class="page"><h2>Mai trả cũng được</h2><p>Trời chưa sáng, cả con đường chỉ có tủ kính của mẹ là sáng đèn. A&nbsp;Tài ngồi kế bên, giữ cuốn tập, lo phần ghi sổ.</p></div>
+          <div class="page"><p>Có thằng nhỏ đi học ngang, đứng nhìn chồng bánh hoài mà không gọi. Mẹ kẹp một ổ, dúi vào tay nó.</p><p class="say">“Mai trả cũng được.”</p></div>
+          <div class="page"><p>Mai rồi lại mai. Thằng nhỏ vẫn ghé, mẹ vẫn kẹp. Cuối tháng A&nbsp;Tài cộng sổ:</p><p class="say">“Mẹ ơi, nó thiếu mình mười&nbsp;bảy&nbsp;ổ&nbsp;rồi.”</p></div>
+          <div class="page"><p>Mẹ cười, xé luôn trang giấy đó lót ổ bánh cho khách kế tiếp.</p><p class="say">“Nó no là trả rồi con.”</p></div>
+          <div class="page"><p>Nhiều năm sau, người đứng xe là A&nbsp;Tài. Một sáng, có anh thanh niên mua một ổ mà đưa tiền mười tám ổ.</p><p class="say">“Em trả mấy ổ hồi lớp&nbsp;Ba.”</p><p>Mẹ không nhớ. A&nbsp;Tài thì nhớ.</p></div>
+          <div class="page"><p>Anh ấy vừa đi, một đứa nhỏ khác đứng trước tủ kính, đếm hoài mấy tờ bạc lẻ. A&nbsp;Tài kẹp một ổ, đưa ra.</p><p class="say">“Mai trả cũng được.”</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Ghé xe -->
+    <section class="visit" id="ghe">
+      <div class="wrap">
+        <div>
+          <h2>Ghé xe A&nbsp;Tài</h2>
+          <p class="addr">50 Tôn&nbsp;Đức&nbsp;Thắng, Sa&nbsp;Đéc, Đồng&nbsp;Tháp</p>
+          <p>Mỗi ngày bán hai buổi: sáng 6 giờ đến 10 giờ, chiều 4 giờ đến 9 giờ tối.</p>
+          <p class="open" data-open></p>
+          <div class="row">
+            <a class="btn" href="https://maps.app.goo.gl/1FZkB96q7LZyFtZZ8" target="_blank" rel="noopener">Chỉ đường</a>
+            <a class="btn ghost" href="tel:0963730809">Gọi 0963&nbsp;730&nbsp;809</a>
+            <a class="btn ghost" data-zalo href="https://zalo.me/0963730809" target="_blank" rel="noopener">Nhắn&nbsp;Zalo</a>
+          </div>
+        </div>
+        <img src="./images/logo.webp" width="528" height="473" loading="lazy" alt="Logo A Tài: ba người cười sau ổ bánh mì lớn">
+      </div>
+      <p class="visits big" data-visits hidden><span class="digits"></span> lượt khách đã ghé trang này</p>
+    </section>
+  </main>
+
+  <div class="dock">
+    <a href="tel:0963730809">Gọi</a>
+    <a data-zalo href="https://zalo.me/0963730809" target="_blank" rel="noopener">Nhắn&nbsp;Zalo</a>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
